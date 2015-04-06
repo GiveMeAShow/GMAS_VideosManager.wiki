@@ -20,4 +20,4 @@ Lien :
 - Adobe encoding guidelines: http://www.adobe.com/devnet/video/encoding.html
 - x265 encooder : https://bitbucket.org/multicoreware/x265/overview
 - MKV specs : http://www.matroska.org/files/matroska.pdf
-
+- MPEG encoding basics : http://www.snellgroup.com/documents/engineering-guides/mpeg-encoding-basics.pdf
