@@ -13,5 +13,6 @@ Format :
 - Module NodeJS
 
 Lien : 
-- https://www.npmjs.com/package/node-webgl
-- http://www.alexander-noe.com/video/documentation/avi.pdf
+- Lib Node + WebGL : https://www.npmjs.com/package/node-webgl
+- AVI specs : http://www.alexander-noe.com/video/documentation/avi.pdf
+- WebM specs : http://www.webmproject.org/docs/container/
