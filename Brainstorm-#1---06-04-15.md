@@ -18,3 +18,6 @@ Lien :
 - WebM specs : http://www.webmproject.org/docs/container/
 - Msdn mp4 tutorial : https://msdn.microsoft.com/en-us/library/windows/desktop/ff819476%28v=vs.85%29.aspx
 - Adobe encoding guidelines: http://www.adobe.com/devnet/video/encoding.html
+- x265 encooder : https://bitbucket.org/multicoreware/x265/overview
+- MKV specs : http://www.matroska.org/files/matroska.pdf
+
