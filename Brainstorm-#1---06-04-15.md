@@ -17,3 +17,4 @@ Lien :
 - AVI specs : http://www.alexander-noe.com/video/documentation/avi.pdf
 - WebM specs : http://www.webmproject.org/docs/container/
 - Msdn mp4 tutorial : https://msdn.microsoft.com/en-us/library/windows/desktop/ff819476%28v=vs.85%29.aspx
+- Adobe encoding guidelines: http://www.adobe.com/devnet/video/encoding.html
