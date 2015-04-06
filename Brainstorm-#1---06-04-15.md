@@ -16,3 +16,4 @@ Lien :
 - Lib Node + WebGL : https://www.npmjs.com/package/node-webgl
 - AVI specs : http://www.alexander-noe.com/video/documentation/avi.pdf
 - WebM specs : http://www.webmproject.org/docs/container/
+- Msdn mp4 tutorial : https://msdn.microsoft.com/en-us/library/windows/desktop/ff819476%28v=vs.85%29.aspx
